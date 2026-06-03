@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\Lab17\Lab17\obj\Debug\Lab17.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Lab17\Lab17\obj\Debug\Lab17.Form1.resources
+C:\Users\user\source\repos\Lab17\Lab17\obj\Debug\Lab17.Properties.Resources.resources
+C:\Users\user\source\repos\Lab17\Lab17\obj\Debug\Lab17.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Lab17\Lab17\obj\Debug\Lab17.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Lab17\Lab17\bin\Debug\Lab17.exe.config
+C:\Users\user\source\repos\Lab17\Lab17\bin\Debug\Lab17.exe
+C:\Users\user\source\repos\Lab17\Lab17\bin\Debug\Lab17.pdb
+C:\Users\user\source\repos\Lab17\Lab17\obj\Debug\Lab17.exe
+C:\Users\user\source\repos\Lab17\Lab17\obj\Debug\Lab17.pdb
